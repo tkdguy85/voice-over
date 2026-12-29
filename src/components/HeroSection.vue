@@ -28,7 +28,7 @@
       </v-carousel-item>
     </v-carousel>
     
-    <p class="hero-text">Whatever your goal, I'm here to help you bring it to life.</p>
+    <p class="hero-text">" Whatever your goal, I'm here to help you bring it to life. "</p>
   </div>
 </template>
 
@@ -111,6 +111,8 @@ export default {
     }
 
     .hero-text {
+      font-style: italic;
+      font-size: 1.5rem;
       @media (max-width: 1000px) {
         padding-top: 30px;
       }
