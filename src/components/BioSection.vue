@@ -3,10 +3,9 @@
   <div class="about-me" id="about">
     <h1>About the Artist</h1>
 
-    <p>Salena Metreger, based in southern California, is a versatile voice-over artist known for bringing scripts to life with professionalism, creativity, and unmatched energy. With an MBA and a background in marketing, business, and creative writing, she approaches every project with audiences in mind. From warm, inviting tones to young, conversational deliveries to authoritative and knowledgeable, she transitions effortlessly between styles, tailoring each performance to meet client needs. She’s known for her top-tier service, professional reliability, and a lighthearted joy that makes her a favorite among returning clients. Recently, she was featured in Fusion Magazine's voiceover edition in September 2025.
-    <br>
-    <br>
-    Salena’s work ranges from character-driven roles in webtoons and video games to serving as the event voice for <strong><em>Black Horizon Brewing Company</em></strong>. She lends her voice to commercials, product training videos, social media reels, and more.</p> 
+    <p>Salena Metreger, based in southern California, is a versatile voice-over artist known for bringing scripts to life with professionalism, creativity, and unmatched energy. With an MBA and a background in marketing, business, and creative writing, she approaches every project with audiences in mind. From warm, inviting tones to young, conversational deliveries to authoritative and knowledgeable, she transitions effortlessly between styles, tailoring each performance to meet client needs. She’s known for her top-tier service, professional reliability, and a lighthearted joy that makes her a favorite among returning clients. Recently, she was featured in Fusion Magazine's voiceover edition in September 2025.</p>
+    
+    <p>Salena’s work ranges from character-driven roles in webtoons and video games to serving as the event voice for <strong><em>Black Horizon Brewing Company</em></strong>. She lends her voice to commercials, product training videos, social media reels, and more.</p> 
   </div>
 
   <!-- Podcast Section -->
@@ -24,21 +23,13 @@
         <p><a href="https://greatvoicepodcast.podbean.com" target="_blank" rel="noopener noreferrer" class="podcast-link">The Great Voice Podcast</a> is an industry show about voiceover where you can listen as host <strong><em>Susan Berkley</em></strong> teaches students how to break down a script and bring it to life as well as hear from industry guests.</p>
       </div>
 
-      <!-- Cold Reads / Hot Takes -->
+      <!-- At the Seam Podcast -->
       <div class="podcast-logo-block">
         <a href="https://attheseampodcast.com/" target="_blank" rel="noopener noreferrer">
           <img class="podcast-logo" src="../assets/at-the-seam.webp" alt="At The Seam audio-drama Logo">
         </a>
         <p><a href="https://attheseampodcast.com/" target="_blank" rel="noopener noreferrer" class="podcast-link">At The Seam</a> is a fantasy investigative audio drama following Nyx, a fairy wisp journalist whose curiosity and ideals pull her into the most dangerous story of her life.</p>
       </div>
-
-      <!-- Cold Reads / Hot Takes -->
-      <!-- <div class="podcast-logo-block">
-        <a href="https://rss.com/podcasts/vsc-coldreads-hottakes/#episodes" target="_blank" rel="noopener noreferrer">
-          <img class="podcast-logo" src="../assets/cold_reads_and_hot_takes_logo.jpg" alt="Cold Reads and Hot Takes Podcast Logo">
-        </a>
-        <p><a href="https://rss.com/podcasts/vsc-coldreads-hottakes/#episodes" target="_blank" rel="noopener noreferrer" class="podcast-link">Cold Read/Hot Takes</a> is a monthly showcase of audio entertainment created, performed, and produced by members of the <strong><em>Voice Support Community (VSC)</em></strong> and features audio monologues, dialogues, and group performances from a wide variety of genres and styles.</p>
-      </div> -->
     </div>
   </div>
 
