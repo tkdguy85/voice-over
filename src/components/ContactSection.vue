@@ -40,7 +40,6 @@
       width: 100%;
     }
 
-    
     .head-shot {
       width: 100%;
       max-height: 250px;
